@@ -40,7 +40,7 @@ On my next revision I will try to cut the costs by atleast 40%
 | 7 | JLCPCB      | PCBS                                   | 5   | $12.71 | [LINK](https://jlcpcb.com/)                                                                                                                                                                                                                                                                 |
 | 8 | TARIFFS     | dumb eu laws                           | 1   | $41    |                                                                                                                                                                                                                                                                                             |
 
-Final prices for each website are available as screenshots on the macondo website. LCSC cart BOM is available as a csv. 
+LCSC cart BOM is available as a csv. 
 Total price for everything is 204.73 USD
 ## Notes
 
