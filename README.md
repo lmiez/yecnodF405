@@ -13,7 +13,7 @@ open-source (not that anyone would want to use it) 40x40 F405 Flight controller 
 - LDO and Buck converter status LEDS
 - 16MB Blackbox flash
 - Full betaflight support
-- ICM 42688-P (kind of a flex with how hard they are to get nowadays)
+- ICM 42688-P
 - 4V5 Pads for RX
 
 This is the first revision of the yecnodF405 so expect more features on the 2nd.
